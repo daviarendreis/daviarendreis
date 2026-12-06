@@ -1,12 +1,12 @@
 <h1 align="center">Davi Arend Reis</h1>
 <p align="center"><i>Software Engineer in the making</i></p>
-<p align="center">Desenvolvedor fullstack em formação | React · TypeScript · Node</p>
+<p align="center">Full stack developer in training | React · TypeScript · Node.js · PostgreSQL</p>
 
 ---
 
 ### About me
 
-I'm a 16-year-old developer from Cascavel, Brazil, self-taught since 15. I learn by building projects that solve real problems. My goal is to become a solid fullstack developer and to understand *why* things work, not just how to make them work.
+I'm a 16-year-old developer from Cascavel, Brazil, self-taught since January 2026. I learn by building projects that solve real problems, and I'm most interested in back-end and infrastructure. My goal is to become a solid developer and to understand *why* things work, not just how to make them work.
 
 ### Tech I work with
 
@@ -18,23 +18,24 @@ I'm a 16-year-old developer from Cascavel, Brazil, self-taught since 15. I learn
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 
 **Currently learning:**
 
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white)
-![Databases](https://img.shields.io/badge/Databases-4479A1?style=flat&logo=databricks&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
 
 **Tools:**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![Radix UI](https://img.shields.io/badge/Radix_UI-161618?style=flat&logo=radixui&logoColor=white)
 
 ### What I'm building
 
-**[Canivete](https://github.com/daviarendreis/Canivete)** · my personal hub of daily-use web apps, rebuilt from scratch in React + TypeScript. Five apps (tasks, habits, finances, notes) under one dashboard that pulls live data from all of them.
+**[MoneyLance](https://github.com/daviarendreis/moneylance-frontend)** · a personal finance PWA in React + TypeScript: balance, transactions, bills with overdue alerts and a 30-day balance chart. Business logic lives in pure functions, and the async data layer is ready to swap the mock for a real API. [Live demo](https://daviarendreis.github.io/moneylance-frontend/)
 
-Next up: building out the back-end side, starting with my own REST API.
+**[Canivete](https://github.com/daviarendreis/Canivete)** · my personal hub of daily-use web apps (tasks, habits, finances, notes) under one dashboard, rebuilt from vanilla JavaScript to React + TypeScript. [Live demo](https://daviarendreis.github.io/Canivete)
+
+Next up: the MoneyLance back-end, with Node.js, Prisma and PostgreSQL.
 
 ---
 
