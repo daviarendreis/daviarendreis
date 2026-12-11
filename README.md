@@ -35,7 +35,7 @@ I'm a 16-year-old developer from Cascavel, Brazil, self-taught since January 202
 
 **[Canivete](https://github.com/daviarendreis/Canivete)** · my personal hub of daily-use web apps (tasks, habits, finances, notes) under one dashboard, rebuilt from vanilla JavaScript to React + TypeScript. [Live demo](https://daviarendreis.github.io/Canivete)
 
-Next up: the MoneyLance back-end, with Node.js, Prisma and PostgreSQL.
+Now building: the MoneyLance back-end, with Node.js, Prisma and PostgreSQL.
 
 ---
 
